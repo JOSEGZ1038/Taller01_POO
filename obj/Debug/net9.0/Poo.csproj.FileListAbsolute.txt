@@ -1,0 +1,14 @@
+C:\Users\Yamile\Desktop\4 semestre universidad\DISEÑO DE SOFTWARE\Poo\bin\Debug\net9.0\Poo.exe
+C:\Users\Yamile\Desktop\4 semestre universidad\DISEÑO DE SOFTWARE\Poo\bin\Debug\net9.0\Poo.deps.json
+C:\Users\Yamile\Desktop\4 semestre universidad\DISEÑO DE SOFTWARE\Poo\bin\Debug\net9.0\Poo.runtimeconfig.json
+C:\Users\Yamile\Desktop\4 semestre universidad\DISEÑO DE SOFTWARE\Poo\bin\Debug\net9.0\Poo.dll
+C:\Users\Yamile\Desktop\4 semestre universidad\DISEÑO DE SOFTWARE\Poo\bin\Debug\net9.0\Poo.pdb
+C:\Users\Yamile\Desktop\4 semestre universidad\DISEÑO DE SOFTWARE\Poo\obj\Debug\net9.0\Poo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yamile\Desktop\4 semestre universidad\DISEÑO DE SOFTWARE\Poo\obj\Debug\net9.0\Poo.AssemblyInfoInputs.cache
+C:\Users\Yamile\Desktop\4 semestre universidad\DISEÑO DE SOFTWARE\Poo\obj\Debug\net9.0\Poo.AssemblyInfo.cs
+C:\Users\Yamile\Desktop\4 semestre universidad\DISEÑO DE SOFTWARE\Poo\obj\Debug\net9.0\Poo.csproj.CoreCompileInputs.cache
+C:\Users\Yamile\Desktop\4 semestre universidad\DISEÑO DE SOFTWARE\Poo\obj\Debug\net9.0\Poo.dll
+C:\Users\Yamile\Desktop\4 semestre universidad\DISEÑO DE SOFTWARE\Poo\obj\Debug\net9.0\refint\Poo.dll
+C:\Users\Yamile\Desktop\4 semestre universidad\DISEÑO DE SOFTWARE\Poo\obj\Debug\net9.0\Poo.pdb
+C:\Users\Yamile\Desktop\4 semestre universidad\DISEÑO DE SOFTWARE\Poo\obj\Debug\net9.0\Poo.genruntimeconfig.cache
+C:\Users\Yamile\Desktop\4 semestre universidad\DISEÑO DE SOFTWARE\Poo\obj\Debug\net9.0\ref\Poo.dll
